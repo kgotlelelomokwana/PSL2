@@ -1,0 +1,91 @@
+body{
+    background: linear-gradient(135deg,hwb(0 71% 21%), hwb(229 4% 75%));
+}
+#mainheading{
+    color: bisque;
+    text-align: center;
+}
+h4{
+    text-align: center;
+    color: hsl(226, 98%, 26%);
+    
+
+}
+h3{
+    text-align: center;
+    color: azure;
+    text-decoration: underline;
+}
+#leagueheading{
+    text-align: center;
+    text-shadow: 2px;
+    text-decoration: wavy;
+}
+div{
+    align-self: center;
+    background-color: blanchedalmond;
+    display: block;
+    width: 1500px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+ol{
+    text-align: center;
+    color: hwb(229 4% 75%);
+}
+ul{
+    text-align: center;
+    color: hwb(229 4% 75%);
+}
+p{
+    text-align: center;
+    color: hwb(229 4% 75%);
+}
+img {
+    display: block;
+    margin: 15px auto;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+tr:hover {background-color: coral;}
+
+
+table{
+    display: block;
+    margin: 30px auto;
+    width:520px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+th {
+    background-color: cadetblue;
+    color: aliceblue;
+}
+#logheading{
+    color: gold;
+    text-align: center;
+    display: block;
+}
+td{
+    color:beige;
+    
+}
+
+hr {
+    width: 70%;
+    border: none;
+    height: 2px;
+    margin: 40px auto;
+    background: linear-gradient(90deg, transparent, hwb(230 0% 2%), transparent);
+}
+#ts{
+    text-decoration: line-through;
+}
+#orl{
+    text-decoration: line-through;
+}
